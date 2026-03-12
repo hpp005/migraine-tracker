@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migraine Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Migraine Tracker</h1>
+
+<div id="calendar"></div>
+
+<button id="summaryBtn">View Monthly Summary</button>
+
+<div id="summary" style="margin-top:20px;"></div>
+
+<div id="popup" style="display:none; border:1px solid black; padding:15px; margin-top:20px;">
+
+<h3>Migraine Log</h3>
+
+<label>Start Time</label><br>
+
+<select id="startHour"></select> :
+<select id="startMinute"></select>
+<select id="startAMPM">
+<option>AM</option>
+<option>PM</option>
+</select>
+
+<br><br>
+
+<label>End Time</label><br>
+
+<select id="endHour"></select> :
+<select id="endMinute"></select>
+<select id="endAMPM">
+<option>AM</option>
+<option>PM</option>
+</select>
+
+<h4>Possible Triggers</h4>
+
+<label><input type="checkbox" id="sleep"> Slept less than 6 hours</label><br>
+<label><input type="checkbox" id="stress"> Stress</label><br>
+<label><input type="checkbox" id="caffeine"> Caffeine</label><br>
+<label><input type="checkbox" id="meal"> Skipped Meal</label><br><br>
+<label><input type="checkbox" id="light"> Direct / Bright Light Exposure</label><br>
+
+<button id="saveLog">Save Migraine</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
